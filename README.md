@@ -138,7 +138,7 @@ The repo also includes VS Code tasks for:
 - Kover is configured to exclude browser tests from coverage tasks so normal build/check stays fast.
 - A pre-commit hook runs formatKotlin, re-stages the fixed files (except ones with unstaged changes, which get a warning), then runs lintKotlin and the unit/arch tests before the commit is accepted.
 - The devcontainer configures core.hooksPath to .githooks automatically.
-- CI (.github/workflows/ci.yml) runs build, Kover, a fat-jar smoke test and browserTest on pushes to main and PRs; Dependabot keeps Gradle, GitHub Actions and devcontainer versions current.
+- CI (.github/workflows/ci.yml) runs build, Kover, a fat-jar smoke test and browserTest on pushes to main and PRs; Dependabot keeps Gradle, GitHub Actions and devcontainer versions current. Dependabot PRs are set to squash auto-merge after required checks pass; enable GitHub's Allow auto-merge repository setting for this workflow to take effect.
 
 ## Logging
 
