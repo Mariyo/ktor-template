@@ -1,7 +1,7 @@
 [versions]
 kotlin = "2.5.0"
 ktor = "3.6.0"
-kotlinter = "5.7.0"
+kotlinter = "6.0.0"
 logback = "1.6.5"
 micrometer = "1.18.0"
 kover = "0.9.11"
