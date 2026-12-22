@@ -1,6 +1,6 @@
 [versions]
 kotlin = "2.5.0"
-ktor = "3.6.0"
+ktor = "3.6.3"
 kotlinter = "6.0.0"
 logback = "1.6.5"
 micrometer = "1.18.1"
